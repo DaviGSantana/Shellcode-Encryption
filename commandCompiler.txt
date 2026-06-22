@@ -1,0 +1,1 @@
+x86_64-w64-mingw32-g++ -O2 shellcodeExec.cpp -o shellcodeExec -I/usr/share/mingw-w64/include -L/usr/lib -s -ffunction-sections -fdata-sections -Wno-write-strings -fno-exceptions -fmerge-all-constants -static-libstdc++ -static-libgcc -fpermissive -Wnarrowing -fexceptions
